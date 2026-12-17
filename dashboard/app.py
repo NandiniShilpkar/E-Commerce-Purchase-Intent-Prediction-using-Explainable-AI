@@ -43,8 +43,26 @@ st.set_page_config(
 st.markdown(
     """
     <style>
+    html, body,
+    .stApp,
+    [data-testid="stApp"],
+    [data-testid="stAppViewContainer"],
+    [data-testid="stAppViewBlockContainer"],
+    [data-testid="stMainBlockContainer"] {
+        background: linear-gradient(
+            135deg,
+            #edf5f1 0%,
+            #dfece6 55%,
+            #f5f1e8 100%
+        ) !important;
+    }
     [data-testid="stAppViewContainer"] {
-        background: linear-gradient(135deg, #f7faf9 0%, #edf5f2 100%);
+        background: linear-gradient(
+            135deg,
+            #edf5f1 0%,
+            #dfece6 55%,
+            #f5f1e8 100%
+        ) !important;
     }
     [data-testid="stHeader"] { background: rgba(0,0,0,0); }
     [data-testid="stSidebar"] { background: #18332f; }
