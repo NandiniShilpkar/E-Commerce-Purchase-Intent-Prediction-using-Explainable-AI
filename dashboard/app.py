@@ -48,7 +48,36 @@ st.markdown(
     }
     [data-testid="stHeader"] { background: rgba(0,0,0,0); }
     [data-testid="stSidebar"] { background: #18332f; }
-    [data-testid="stSidebar"] * { color: #f8fafc; }
+    [data-testid="stSidebar"] * {
+        color: #18332f !important;
+    }
+    [data-testid="stSidebar"] [data-testid="stMarkdownContainer"] p {
+        color: #18332f !important;
+        font-weight: 700;
+    }
+    [data-testid="stSidebar"] [role="radiogroup"] label {
+        background: #f7faf8;
+        color: #18332f !important;
+        border: 1px solid #cfe0d8;
+        border-radius: 10px;
+        padding: 8px 10px;
+        margin: 3px 0;
+    }
+    [data-testid="stSidebar"] [role="radiogroup"] label:hover {
+        background: #e8f1ed;
+        border-color: #75ab9a;
+    }
+    [data-testid="stSidebar"] [role="radiogroup"] label:has(input:checked) {
+        background: #23856f;
+        border-color: #23856f;
+        color: #ffffff !important;
+    }
+    [data-testid="stSidebar"] [role="radiogroup"] label:has(input:checked) * {
+        color: #ffffff !important;
+    }
+    [data-testid="stSidebar"] [role="radio"] {
+        accent-color: #23856f;
+    }
     .hero {
         padding: 1.25rem 1.5rem;
         border-radius: 16px;
@@ -59,6 +88,15 @@ st.markdown(
     }
     .hero h1 { margin: 0; font-size: 2rem; }
     .hero p { margin: .35rem 0 0; opacity: .92; }
+    [data-testid="stHeading"],
+    [data-testid="stHeading"] h1,
+    [data-testid="stHeading"] h2,
+    [data-testid="stHeading"] h3,
+    .stApp h1,
+    .stApp h2,
+    .stApp h3 {
+        color: #18332f !important;
+    }
     div[data-testid="stMetric"] {
         background: linear-gradient(145deg, #ffffff 0%, #f3f7f5 100%);
         border: 1px solid #cfe0d8;
