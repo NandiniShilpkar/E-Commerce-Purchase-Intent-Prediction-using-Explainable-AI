@@ -60,11 +60,21 @@ st.markdown(
     .hero h1 { margin: 0; font-size: 2rem; }
     .hero p { margin: .35rem 0 0; opacity: .92; }
     div[data-testid="stMetric"] {
-        background: white;
-        border: 1px solid #dde8e4;
+        background: linear-gradient(145deg, #ffffff 0%, #f3f7f5 100%);
+        border: 1px solid #cfe0d8;
         border-radius: 14px;
         padding: 16px;
-        box-shadow: 0 4px 16px rgba(15,23,42,.05);
+        box-shadow: 0 6px 18px rgba(23,107,91,.10);
+    }
+    div[data-testid="stMetric"] label {
+        color: #557068 !important;
+    }
+    div[data-testid="stMetric"] [data-testid="stMetricValue"] {
+        color: #176b5b !important;
+        font-weight: 700;
+    }
+    div[data-testid="stMetric"] [data-testid="stMetricDelta"] {
+        color: #6f7f79 !important;
     }
     .insight {
         background: white;
