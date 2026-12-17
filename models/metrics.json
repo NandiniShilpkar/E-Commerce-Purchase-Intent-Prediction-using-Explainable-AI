@@ -1,0 +1,114 @@
+{
+  "winner": "catboost",
+  "threshold": 0.020823731782477033,
+  "models": {
+    "logistic_regression": {
+      "test_accuracy": 0.9104166666666667,
+      "test_precision": 0.6551724137931034,
+      "test_recall": 0.9071618037135278,
+      "test_f1": 0.760845383759733,
+      "test_roc_auc": 0.9650766844419153,
+      "test_average_precision": 0.8035541040657389,
+      "test_confusion_matrix": [
+        [
+          1843,
+          180
+        ],
+        [
+          35,
+          342
+        ]
+      ]
+    },
+    "decision_tree": {
+      "test_accuracy": 0.8954166666666666,
+      "test_precision": 0.6684491978609626,
+      "test_recall": 0.6631299734748011,
+      "test_f1": 0.6657789613848203,
+      "test_roc_auc": 0.8009174335984979,
+      "test_average_precision": 0.4793329056242607,
+      "test_confusion_matrix": [
+        [
+          1899,
+          124
+        ],
+        [
+          127,
+          250
+        ]
+      ]
+    },
+    "random_forest": {
+      "test_accuracy": 0.9220833333333334,
+      "test_precision": 0.7178899082568807,
+      "test_recall": 0.830238726790451,
+      "test_f1": 0.7699876998769988,
+      "test_roc_auc": 0.9663393520928422,
+      "test_average_precision": 0.8231166997933718,
+      "test_confusion_matrix": [
+        [
+          1900,
+          123
+        ],
+        [
+          64,
+          313
+        ]
+      ]
+    },
+    "xgboost": {
+      "test_accuracy": 0.9166666666666666,
+      "test_precision": 0.6718446601941748,
+      "test_recall": 0.9177718832891246,
+      "test_f1": 0.7757847533632287,
+      "test_roc_auc": 0.9708642389706702,
+      "test_average_precision": 0.840193840376287,
+      "test_confusion_matrix": [
+        [
+          1854,
+          169
+        ],
+        [
+          31,
+          346
+        ]
+      ]
+    },
+    "lightgbm": {
+      "test_accuracy": 0.9233333333333333,
+      "test_precision": 0.7198177676537585,
+      "test_recall": 0.8381962864721485,
+      "test_f1": 0.7745098039215687,
+      "test_roc_auc": 0.9689433582763735,
+      "test_average_precision": 0.8287135733625737,
+      "test_confusion_matrix": [
+        [
+          1900,
+          123
+        ],
+        [
+          61,
+          316
+        ]
+      ]
+    },
+    "catboost": {
+      "test_accuracy": 0.9308333333333333,
+      "test_precision": 0.7955182072829131,
+      "test_recall": 0.753315649867374,
+      "test_f1": 0.773841961852861,
+      "test_roc_auc": 0.9723825869870494,
+      "test_average_precision": 0.8459394666531093,
+      "test_confusion_matrix": [
+        [
+          1950,
+          73
+        ],
+        [
+          93,
+          284
+        ]
+      ]
+    }
+  }
+}

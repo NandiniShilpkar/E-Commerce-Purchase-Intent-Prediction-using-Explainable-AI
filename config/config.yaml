@@ -1,0 +1,37 @@
+paths:
+  data: "dataset/ecommerce_sessions.csv"
+  model_dir: "models"
+  model: "models/best_model.joblib"
+  pipeline: "models/preprocessing.joblib"
+  metrics: "models/metrics.json"
+  threshold: "models/threshold.json"
+  model_card: "docs/model_card.md"
+random_seed: 42
+test_size: 0.2
+cv_folds: 5
+target_name: "Converted"
+decision_threshold: 0.5
+categorical_columns:
+  - Month
+  - OperatingSystems
+  - Browser
+  - Region
+  - TrafficType
+  - VisitorType
+  - Weekend
+numeric_columns:
+  - Administrative
+  - Administrative_Duration
+  - Informational
+  - Informational_Duration
+  - ProductRelated
+  - ProductRelated_Duration
+  - BounceRates
+  - ExitRates
+  - PageValues
+  - SpecialDay
+feature_engineering:
+  include_page_values: true
+business:
+  conversion_value: 100.0
+  intervention_cost: 5.0

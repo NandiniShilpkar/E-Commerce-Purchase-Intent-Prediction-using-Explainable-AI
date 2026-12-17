@@ -1,0 +1,5 @@
+{
+  "threshold": 0.020823731782477033,
+  "expected_value": 33180.0,
+  "method": "grid search over precision-recall operating points"
+}
