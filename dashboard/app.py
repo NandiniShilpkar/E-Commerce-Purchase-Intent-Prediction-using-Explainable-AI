@@ -78,6 +78,19 @@ st.markdown(
     [data-testid="stSidebar"] [role="radio"] {
         accent-color: #23856f;
     }
+    [data-testid="stSidebarCollapseButton"],
+    [data-testid="stSidebarCollapseButton"] *,
+    [data-testid="stSidebarCollapsedControl"],
+    [data-testid="stSidebarCollapsedControl"] *,
+    button[title*="sidebar"],
+    button[aria-label*="sidebar"] {
+        color: #18332f !important;
+        fill: #18332f !important;
+        stroke: #18332f !important;
+        background: #ffffff !important;
+        border: 1px solid #cfe0d8 !important;
+        border-radius: 8px !important;
+    }
     .hero {
         padding: 1.25rem 1.5rem;
         border-radius: 16px;
@@ -96,6 +109,20 @@ st.markdown(
     .stApp h2,
     .stApp h3 {
         color: #18332f !important;
+    }
+    [data-testid="stSubheader"],
+    [data-testid="stSubheader"] *,
+    [data-testid="stWidgetLabel"],
+    [data-testid="stWidgetLabel"] p,
+    [data-testid="stWidgetLabel"] label,
+    [data-testid="stFormSubmitButton"] button,
+    .stForm label,
+    .stForm [data-testid="stMarkdownContainer"] p {
+        color: #18332f !important;
+    }
+    [data-testid="stWidgetLabel"] p {
+        font-weight: 700;
+        font-size: 0.92rem;
     }
     div[data-testid="stMetric"] {
         background: linear-gradient(145deg, #ffffff 0%, #f3f7f5 100%);
