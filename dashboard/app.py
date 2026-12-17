@@ -44,16 +44,16 @@ st.markdown(
     """
     <style>
     [data-testid="stAppViewContainer"] {
-        background: linear-gradient(135deg, #f8fafc 0%, #eef2ff 100%);
+        background: linear-gradient(135deg, #f7faf9 0%, #edf5f2 100%);
     }
     [data-testid="stHeader"] { background: rgba(0,0,0,0); }
-    [data-testid="stSidebar"] { background: #172033; }
+    [data-testid="stSidebar"] { background: #18332f; }
     [data-testid="stSidebar"] * { color: #f8fafc; }
     .hero {
         padding: 1.25rem 1.5rem;
         border-radius: 16px;
         color: white;
-        background: linear-gradient(120deg, #4f46e5, #2563eb 55%, #0891b2);
+        background: linear-gradient(120deg, #176b5b, #23856f 55%, #d39a5a);
         margin-bottom: 1rem;
         box-shadow: 0 10px 30px rgba(37,99,235,.16);
     }
@@ -61,14 +61,14 @@ st.markdown(
     .hero p { margin: .35rem 0 0; opacity: .92; }
     div[data-testid="stMetric"] {
         background: white;
-        border: 1px solid #e5eaf1;
+        border: 1px solid #dde8e4;
         border-radius: 14px;
         padding: 16px;
         box-shadow: 0 4px 16px rgba(15,23,42,.05);
     }
     .insight {
         background: white;
-        border-left: 5px solid #4f46e5;
+        border-left: 5px solid #23856f;
         border-radius: 10px;
         padding: 12px 16px;
         margin: 8px 0;
@@ -123,7 +123,7 @@ if page == "Overview":
             nbins=50,
             barmode="overlay",
             opacity=0.72,
-            color_discrete_map={0: "#94a3b8", 1: "#4f46e5"},
+            color_discrete_map={0: "#adb8b4", 1: "#23856f"},
             title="Page values by purchase outcome",
         )
         fig.update_layout(template="plotly_white", height=430)
@@ -140,7 +140,7 @@ if page == "Overview":
             hole=0.68,
             title="Session conversion mix",
             color=counts.index,
-            color_discrete_map={"No purchase": "#cbd5e1", "Purchase": "#6366f1"},
+            color_discrete_map={"No purchase": "#d4ddd9", "Purchase": "#23856f"},
         )
         fig.update_layout(template="plotly_white", height=430)
         st.plotly_chart(fig, use_container_width=True)
@@ -231,11 +231,11 @@ elif page == "Live Session Scoring":
                         number={"suffix": "%"},
                         gauge={
                             "axis": {"range": [0, 100]},
-                            "bar": {"color": "#4f46e5"},
+                            "bar": {"color": "#23856f"},
                             "steps": [
                                 {"range": [0, 25], "color": "#e2e8f0"},
-                                {"range": [25, 60], "color": "#c7d2fe"},
-                                {"range": [60, 100], "color": "#a5b4fc"},
+                                {"range": [25, 60], "color": "#b9d7cd"},
+                                {"range": [60, 100], "color": "#75ab9a"},
                             ],
                         },
                     )
@@ -267,7 +267,7 @@ elif page == "Funnel & Cohorts":
         color="Converted",
         barmode="group",
         title="Session volume and outcomes by month",
-        color_discrete_map={0: "#94a3b8", 1: "#4f46e5"},
+        color_discrete_map={0: "#adb8b4", 1: "#23856f"},
     )
     fig.update_layout(template="plotly_white")
     st.plotly_chart(fig, use_container_width=True)
@@ -286,7 +286,7 @@ elif page == "Funnel & Cohorts":
             text_auto=".1%",
             title="Conversion rate by visitor type",
             color="Conversion rate",
-            color_continuous_scale="Purples",
+            color_continuous_scale=["#e8efec", "#75ab9a", "#176b5b"],
         )
         fig.update_layout(template="plotly_white", yaxis_tickformat=".0%")
         st.plotly_chart(fig, use_container_width=True)
@@ -304,7 +304,7 @@ elif page == "Funnel & Cohorts":
             text_auto=".1%",
             title="Conversion rate by calendar context",
             color="Conversion rate",
-            color_continuous_scale="Teal",
+            color_continuous_scale=["#edf1ef", "#75ab9a", "#176b5b"],
         )
         fig.update_layout(template="plotly_white", yaxis_tickformat=".0%")
         st.plotly_chart(fig, use_container_width=True)
@@ -360,7 +360,7 @@ elif page == "Explainability":
         size="ProductRelated",
         hover_data=["VisitorType", "Month"],
         title="Behaviour space: exit rate, page value, and purchase outcome",
-        color_discrete_map={0: "#94a3b8", 1: "#4f46e5"},
+        color_discrete_map={0: "#adb8b4", 1: "#23856f"},
     )
     fig.update_layout(template="plotly_white")
     st.plotly_chart(fig, use_container_width=True)
@@ -387,7 +387,7 @@ else:
             x=["No purchase", "Purchase"],
             y=["No purchase", "Purchase"],
             title="Held-out confusion matrix",
-            color_continuous_scale="Purples",
+            color_continuous_scale=["#edf1ef", "#75ab9a", "#176b5b"],
         )
         fig.update_layout(template="plotly_white")
         st.plotly_chart(fig, use_container_width=True)
